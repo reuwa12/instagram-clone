@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"name": "backend",
+		"path": "."
+	},
+	{
+		"name": "instagram_clone",
+		"path": "../../../IdeaProjects/instagram_clone"
+	}
+],
+  "settings": {}
+}
